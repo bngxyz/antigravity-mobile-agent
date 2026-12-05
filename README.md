@@ -1,44 +1,10 @@
-# Antigravity Mobile Agent
+# Antigravity Phone Agent
 
-🇹🇭 [ภาษาไทย](#ภาษาไทย) · 🇬🇧 [English](#english)
+🇬🇧 [English](#english) · 🇹🇭 [ภาษาไทย](#ภาษาไทย)
 
 [![Demo](docs/demo-preview.png)](docs/demo.mp4)
 
-▶️ **Demo / คลิปตัวอย่าง:** [docs/demo.mp4](docs/demo.mp4) — สั่ง AI ให้เปิด Facebook พิมพ์ "สวัสดี" แล้วตั้งโพสต์เป็นส่วนตัว / ask the AI to open Facebook, type "สวัสดี" and set the post to private.
-
----
-
-## ภาษาไทย
-
-แอพแชทกับ **Antigravity** บน **Android** ที่คุยได้ตามปกติ และเมื่อสั่ง AI จะอ่านหน้าจอและควบคุมมือถือให้ (กด, กดค้าง, ปัด, พิมพ์, Back/Home, เปิดแอพ) โดยไม่ต้อง Root ผ่าน **AccessibilityService + Overlay**
-
-ล็อกอินด้วย **Google เท่านั้น** (ไม่ต้องกรอก OAuth key) แล้วเรียกโมเดลผ่าน **Antigravity** โดยตรง
-
-### วิธีใช้
-1. Build แอพตามหัวข้อ "Build" ด้านล่าง แล้วติดตั้งลงมือถือ
-2. เปิดแอพครั้งแรก → หน้าขอสิทธิ์ (Google, Accessibility, แสดงทับแอพอื่น, แจ้งเตือน) ให้ครบ
-3. ครบแล้วเข้าหน้าแชทเอง → ไปที่ ⚙ ตั้งค่า เลือกโมเดล
-4. พิมพ์คุยได้ตามปกติ หรือสั่งงาน เช่น "เปิด YouTube แล้วค้นหาเพลง lo-fi"
-
-### ระหว่าง AI ควบคุมมือถือ
-- มีข้อความเล็กๆ ข้างปุ่มหยุด/พัก บอกว่า AI กำลังคิดอะไร (และใน chat มีฟองกำลังคิด)
-- มีไอคอนเมาส์เล็กๆ เลื่อนไปที่จุดที่ AI กำลังจะแตะ
-- ตั้งค่า: โหมดสี (มืด/ดำสนิท/สว่าง), สีหลักของแอพ, เปิด/ปิดและเปลี่ยนสีไอคอนเมาส์
-
-### Build
-1. ต้องใช้ Android Studio (JDK 17+ / SDK 36)
-2. สร้างไฟล์ `android-app/local.properties` (ไม่ถูก commit) แล้วใส่:
-   ```properties
-   sdk.dir=<path ของ Android SDK>
-   GOOGLE_OAUTH_CLIENT_SECRET=<Google OAuth client secret ของคุณ>
-   ```
-   ถ้าไม่ใส่ `GOOGLE_OAUTH_CLIENT_SECRET` การ build จะ error ทันที
-3. เปิด `android-app` ใน Android Studio หรือรัน `gradlew assembleDebug`
-
-> ⚠️ ความลับ (secret) และไฟล์ APK ไม่ได้อยู่ใน repo นี้โดยตั้งใจ
-
-### ข้อควรระวัง
-แอพนี้ควบคุมมือถือแทนคุณ ตรวจสอบสิ่งที่ AI ทำเสมอ และอย่าให้ AI กรอกรหัสผ่าน/OTP หรือยืนยันการชำระเงินโดยไม่ถามคุณก่อน
+▶️ **Demo:** [docs/demo.mp4](docs/demo.mp4) — ask the AI to open Facebook, type "สวัสดี" and set the post to private. / คลิปตัวอย่าง: สั่ง AI เปิด Facebook พิมพ์ "สวัสดี" แล้วตั้งโพสต์เป็นส่วนตัว
 
 ---
 
@@ -73,3 +39,37 @@ Sign in with **Google only** (no OAuth key to paste); models are called through 
 
 ### Safety
 This app operates your phone on your behalf. Always review what the AI does, and never let it enter passwords/OTPs or confirm payments without asking you first.
+
+---
+
+## ภาษาไทย
+
+แอพแชทกับ **Antigravity** บน **Android** ที่คุยได้ตามปกติ และเมื่อสั่ง AI จะอ่านหน้าจอและควบคุมมือถือให้ (กด, กดค้าง, ปัด, พิมพ์, Back/Home, เปิดแอพ) โดยไม่ต้อง Root ผ่าน **AccessibilityService + Overlay**
+
+ล็อกอินด้วย **Google เท่านั้น** (ไม่ต้องกรอก OAuth key) แล้วเรียกโมเดลผ่าน **Antigravity** โดยตรง
+
+### วิธีใช้
+1. Build แอพตามหัวข้อ "Build" ด้านล่าง แล้วติดตั้งลงมือถือ
+2. เปิดแอพครั้งแรก → หน้าขอสิทธิ์ (Google, Accessibility, แสดงทับแอพอื่น, แจ้งเตือน) ให้ครบ
+3. ครบแล้วเข้าหน้าแชทเอง → ไปที่ ⚙ ตั้งค่า เลือกโมเดล
+4. พิมพ์คุยได้ตามปกติ หรือสั่งงาน เช่น "เปิด YouTube แล้วค้นหาเพลง lo-fi"
+
+### ระหว่าง AI ควบคุมมือถือ
+- มีข้อความเล็กๆ ข้างปุ่มหยุด/พัก บอกว่า AI กำลังคิดอะไร (และใน chat มีฟองกำลังคิด)
+- มีไอคอนเมาส์เล็กๆ เลื่อนไปที่จุดที่ AI กำลังจะแตะ
+- ตั้งค่า: โหมดสี (มืด/ดำสนิท/สว่าง), สีหลักของแอพ, เปิด/ปิดและเปลี่ยนสีไอคอนเมาส์
+
+### Build
+1. ต้องใช้ Android Studio (JDK 17+ / SDK 36)
+2. สร้างไฟล์ `android-app/local.properties` (ไม่ถูก commit) แล้วใส่:
+   ```properties
+   sdk.dir=<path ของ Android SDK>
+   GOOGLE_OAUTH_CLIENT_SECRET=<Google OAuth client secret ของคุณ>
+   ```
+   ถ้าไม่ใส่ `GOOGLE_OAUTH_CLIENT_SECRET` การ build จะ error ทันที
+3. เปิด `android-app` ใน Android Studio หรือรัน `gradlew assembleDebug`
+
+> ⚠️ ความลับ (secret) และไฟล์ APK ไม่ได้อยู่ใน repo นี้โดยตั้งใจ
+
+### ข้อควรระวัง
+แอพนี้ควบคุมมือถือแทนคุณ ตรวจสอบสิ่งที่ AI ทำเสมอ และอย่าให้ AI กรอกรหัสผ่าน/OTP หรือยืนยันการชำระเงินโดยไม่ถามคุณก่อน
