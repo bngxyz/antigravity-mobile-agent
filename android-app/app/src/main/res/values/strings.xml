@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Antigravity Mobile Agent</string>
+    <string name="accessibility_service_label">Antigravity Phone Control</string>
+    <string name="accessibility_service_description">Allow Antigravity Mobile Agent to read screen elements and perform tap, swipe, and typing gestures on your behalf.</string>
+</resources>
