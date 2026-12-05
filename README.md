@@ -1,4 +1,4 @@
-# Antigravity Phone Agent
+# Antigravity Mobile Agent
 
 🇬🇧 [English](#english) · 🇹🇭 [ภาษาไทย](#ภาษาไทย)
 
